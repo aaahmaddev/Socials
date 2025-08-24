@@ -1,0 +1,286 @@
+.main {
+    background-color: #000;
+}
+
+.main-container {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.box {
+    width: 80%;
+    height: 75px;
+    border-radius: 10px;
+    background-color: #8572b2;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+}
+
+.test {
+    width: 79%;
+}
+
+@media (max-width: 750px) {
+    .test {
+        width: 67%;
+    }
+}
+
+@media (max-width: 420px) {
+    .test {
+        width: 55%;
+    }
+}
+
+/* asosiy box */
+.box {
+    width: 80%;
+    height: 75px;
+    border-radius: 12px;
+    background: #111;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    cursor: pointer;
+}
+
+/* asosiy box */
+.box {
+    width: 80%;
+    height: 75px;
+    border-radius: 12px;
+    background: #111;
+    /* ichki fon */
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Yonuvchi border effekti */
+.box::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border-radius: 14px;
+    background: linear-gradient(270deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00ab, #ff0000);
+    background-size: 400%;
+    z-index: -1;
+    animation: animateBorder 8s linear infinite;
+}
+
+/* Animatsiya */
+@keyframes animateBorder {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Har bir tarmoq ranglari */
+
+/* Instagram */
+.instagram::before {
+    background: linear-gradient(270deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+    background-size: 400%;
+}
+
+/* Telegram */
+.telegram::before {
+    background: linear-gradient(270deg, #0088cc, #00c6ff, #0088cc);
+    background-size: 300%;
+}
+
+/* Gmail */
+.gmail::before {
+    background: linear-gradient(270deg, #d93025, #ea4335, #ff6f61, #d93025);
+    background-size: 300%;
+}
+
+/* YouTube */
+.youtube::before {
+    background: linear-gradient(270deg, #ff0000, #cc0000, #ff4c4c);
+    background-size: 300%;
+}
+
+/* GitHub */
+.github::before {
+    background: linear-gradient(270deg, #6cc644, #333, #bd2c00);
+    background-size: 300%;
+}
+
+/* VK */
+.vk::before {
+    background: linear-gradient(270deg, #2787f5, #1e60a3, #2787f5);
+    background-size: 300%;
+}
+
+/* Chess */
+.chess::before {
+    background: linear-gradient(270deg, #3b7d34, #6bbf59, #00ff99, #3b7d34);
+    background-size: 300%;
+}
+
+/* asosiy box */
+.box {
+    width: 80%;
+    height: 75px;
+    border-radius: 12px;
+    background: #111;
+    /* ichki fon */
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Yonuvchi border effekti */
+.box::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border-radius: 14px;
+    background-size: 400%;
+    z-index: -1;
+    animation: animateBorder 8s linear infinite;
+}
+
+/* Hover effekti */
+.box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+}
+
+/* Animatsiya */
+@keyframes animateBorder {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Har bir tarmoq ranglari */
+
+/* Instagram */
+.instagram::before {
+    background: linear-gradient(270deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.instagram:hover {
+    box-shadow: 0 0 30px #d62976, 0 0 50px #962fbf;
+}
+
+/* Telegram */
+.telegram::before {
+    background: linear-gradient(270deg, #0088cc, #00c6ff, #0088cc);
+}
+
+.telegram:hover {
+    box-shadow: 0 0 30px #00c6ff, 0 0 50px #0088cc;
+}
+
+/* Gmail */
+.gmail::before {
+    background: linear-gradient(270deg, #d93025, #ea4335, #ff6f61, #d93025);
+}
+
+.gmail:hover {
+    box-shadow: 0 0 30px #ea4335, 0 0 50px #ff6f61;
+}
+
+/* YouTube */
+.youtube::before {
+    background: linear-gradient(270deg, #ff0000, #cc0000, #ff4c4c);
+}
+
+.youtube:hover {
+    box-shadow: 0 0 30px #ff0000, 0 0 50px #cc0000;
+}
+
+/* GitHub */
+.github::before {
+    background: linear-gradient(270deg, #6cc644, #333, #bd2c00);
+}
+
+.github:hover {
+    box-shadow: 0 0 30px #6cc644, 0 0 50px #333;
+}
+
+/* VK */
+.vk::before {
+    background: linear-gradient(270deg, #2787f5, #1e60a3, #2787f5);
+}
+
+.vk:hover {
+    box-shadow: 0 0 30px #2787f5, 0 0 50px #1e60a3;
+}
+
+/* Chess */
+.chess::before {
+    background: linear-gradient(270deg, #3b7d34, #6bbf59, #00ff99, #3b7d34);
+}
+
+.chess:hover {
+    box-shadow: 0 0 30px #6bbf59, 0 0 50px #00ff99;
+}
+
+
+.box:active {
+    transform: scale(0.92);
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.7);
+}
+
+
+.ahmadjaan-glow {
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 0 0 5px #0ff,
+        0 0 10px #0ff,
+        0 0 20px #0ff,
+        0 0 40px #0ff;
+    animation: neonPulse 1.5s infinite alternate;
+}
+
+@keyframes neonPulse {
+    from {
+        text-shadow: 0 0 5px #0ff,
+            0 0 10px #0ff,
+            0 0 20px #0ff,
+            0 0 40px #0ff;
+    }
+
+    to {
+        text-shadow: 0 0 10px #0ff,
+            0 0 20px #0ff,
+            0 0 40px #0ff,
+            0 0 60px #0ff;
+    }
+}
